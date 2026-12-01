@@ -1,5 +1,5 @@
 import { menu } from "./menu-data.js";
-import { translations } from "./menu-translations.js";
+import { translations } from "./menu-translations.js?v=2";
 import { initHeroGallery } from "./hero-gallery.js";
 
 const browse = document.querySelector("#browse");
@@ -33,7 +33,10 @@ let sections;
 let messages;
 let selected = "all";
 
-function savedLanguage() {
+function initialLanguage() {
+  const linked = new URLSearchParams(window.location.search).get("lang");
+  if (linked === defaultLanguage || Object.hasOwn(translations, linked)) return linked;
+
   try {
     const saved = localStorage.getItem(languagePreference);
     if (Object.hasOwn(translations, saved)) return saved;
@@ -212,6 +215,11 @@ language.addEventListener("click", (event) => {
   const locale = option.dataset.language;
   if (locale !== document.documentElement.lang) {
     applyLanguage(locale);
+    const link = new URL(window.location.href);
+    if (link.searchParams.has("lang")) {
+      link.searchParams.set("lang", locale);
+      window.history.replaceState(window.history.state, "", link);
+    }
     try {
       localStorage.setItem(languagePreference, locale);
     } catch {
@@ -237,7 +245,7 @@ document.addEventListener("pointerdown", (event) => {
   if (language.open && !language.contains(event.target)) language.open = false;
 });
 
-applyLanguage(savedLanguage());
+applyLanguage(initialLanguage());
 language.hidden = false;
 
 function scrollToOldMenuLink() {

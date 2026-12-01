@@ -49,6 +49,7 @@ export const translations = {
       feedbackText: "오늘의 식사 경험을 들려주세요. 연락처 입력은 선택 사항입니다.",
       feedbackForm: "고객 의견 보내기",
       newWindow: " (새 탭에서 열림)",
+      footerBrand: "한국의 연인",
       backToTop: "맨 위로",
     },
     count: (n) => `${n}개`,
