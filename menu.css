@@ -634,6 +634,9 @@ html:not(:lang(zh)) .browse-heading p { text-align: end; white-space: normal; }
 
 .dish-name { font-size: 1rem; line-height: 1.45; overflow-wrap: anywhere; }
 .dish-korean { margin-top: .25rem; color: var(--quiet); font-size: .8125rem; overflow-wrap: anywhere; }
+html:lang(ko) .dish-korean,
+html:lang(ko) .section-korean,
+html:lang(ko) .hero-photo figcaption [lang="ko"] { display: none; }
 .dish-note { margin-top: .43rem; color: var(--quiet); font-size: .8125rem; }
 
 .price {
