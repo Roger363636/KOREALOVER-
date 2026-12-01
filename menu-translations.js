@@ -62,7 +62,10 @@ export const translations = {
       },
       pasta: {
         title: "Pasta",
-        notes: ["Any pasta can be made without heat. Pasta is unavailable when the owner is away."],
+        notes: [
+          "Any pasta dish can be made non-spicy. We pause pasta service when the owner is too busy or off duty.",
+          "Message us in advance to reserve a pasta dish. You can also order at the counter during quieter afternoon hours.",
+        ],
       },
       snacks: {
         title: "Snacks",
@@ -182,7 +185,10 @@ export const translations = {
       },
       pasta: {
         title: "Pasta",
-        notes: ["Alle Pastagerichte können ohne Schärfe zubereitet werden. Wenn der Inhaber nicht da ist, gibt es keine Pasta."],
+        notes: [
+          "Alle Pastagerichte können ohne Schärfe zubereitet werden. Wenn der Inhaber zu beschäftigt ist oder an diesem Tag nicht arbeitet, servieren wir keine Pasta.",
+          "Reservieren Sie Ihr Pastagericht gern im Voraus per Nachricht. Am Nachmittag können Sie Pasta außerhalb der Stoßzeiten auch an der Theke bestellen.",
+        ],
       },
       snacks: {
         title: "Snacks",
@@ -302,7 +308,10 @@ export const translations = {
       },
       pasta: {
         title: "Pâtes",
-        notes: ["Tous les plats de pâtes peuvent être préparés sans piment. Les pâtes ne sont pas servies en l’absence du patron."],
+        notes: [
+          "Tous les plats de pâtes peuvent être préparés sans piment. Nous suspendons le service des pâtes quand le patron est trop occupé ou ne travaille pas ce jour-là.",
+          "Vous pouvez réserver votre plat de pâtes à l’avance en nous envoyant un message. L’après-midi, vous pouvez aussi commander au comptoir pendant les heures creuses.",
+        ],
       },
       snacks: {
         title: "En-cas",
@@ -422,7 +431,10 @@ export const translations = {
       },
       pasta: {
         title: "Pasta",
-        notes: ["Todos los platos de pasta se pueden preparar sin picante. No servimos pasta cuando el dueño no está."],
+        notes: [
+          "Todos los platos de pasta se pueden preparar sin picante. No servimos pasta cuando el dueño está demasiado ocupado o no trabaja ese día.",
+          "Si te apetece pasta, escríbenos con antelación para reservar tu plato. También puedes pedirla en el mostrador en las horas más tranquilas de la tarde.",
+        ],
       },
       snacks: {
         title: "Aperitivos",
