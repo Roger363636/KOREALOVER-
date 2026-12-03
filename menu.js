@@ -1,5 +1,5 @@
 import { menu } from "./menu-data.js";
-import { translations } from "./menu-translations.js?v=2";
+import { translations } from "./menu-translations.js?v=3";
 import { initHeroGallery } from "./hero-gallery.js";
 
 const browse = document.querySelector("#browse");
